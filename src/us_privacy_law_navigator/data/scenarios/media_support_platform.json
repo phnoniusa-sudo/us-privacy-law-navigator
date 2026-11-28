@@ -1,0 +1,85 @@
+{
+  "id": "media_support_platform",
+  "order": 4,
+  "synthetic": true,
+  "title": "Streaming platform: video pixels, chat session replay, offshore support vendor, AI resume screening (12.10, 16.5, 17.5)",
+  "organization": "Cascade Streams (fictional)",
+  "book_refs": [
+    "12.2",
+    "12.5",
+    "12.7",
+    "12.10",
+    "16.5",
+    "17.5"
+  ],
+  "states": [
+    "State A",
+    "State B"
+  ],
+  "facts": {
+    "consumer_facing": true,
+    "privacy_or_ai_claims": true,
+    "video_content": true,
+    "viewing_data_to_third_parties": true,
+    "communications_content_capture": true,
+    "commercial_email": true,
+    "employees_or_applicants": true,
+    "ai_in_employment_decisions": true,
+    "foreign_counterparty_access": true,
+    "country_of_concern_or_covered_person": "unknown",
+    "sensitive_or_gov_data": "unknown",
+    "state_consumers": true,
+    "personal_info_of_residents": true,
+    "vendor_reuses_data": false
+  },
+  "analysis": {
+    "open_questions": {
+      "country_of_concern_or_covered_person": "Vendor manager",
+      "sensitive_or_gov_data": "Privacy lead"
+    },
+    "state_worksheet": [
+      {
+        "state": "State A",
+        "last_verified": "2026-11-15",
+        "source": "official statute"
+      },
+      {
+        "state": "State B",
+        "last_verified": "2026-11-15",
+        "source": "official statute"
+      }
+    ],
+    "notes": "Breach notices: all states require the same notice, so one template works."
+  },
+  "expect": {
+    "status": "GAPS",
+    "issues": {
+      "ftc-act-5": "IMPLICATED",
+      "ecpa": "IMPLICATED",
+      "vppa": "IMPLICATED",
+      "can-spam": "IMPLICATED",
+      "state-consumer-privacy": "IMPLICATED",
+      "state-security-breach": "IMPLICATED",
+      "employment": "IMPLICATED",
+      "cross-border-dsp": "NEEDS_FACTS",
+      "coppa": "NOT_INDICATED",
+      "ferpa": "NOT_INDICATED",
+      "glba": "NOT_INDICATED",
+      "fcra": "NOT_INDICATED",
+      "hipaa": "NOT_INDICATED",
+      "ftc-hbnr": "NOT_INDICATED",
+      "gina": "NOT_INDICATED",
+      "biometric": "NOT_INDICATED",
+      "tcpa": "NOT_INDICATED",
+      "privacy-act": "NOT_INDICATED"
+    },
+    "gates": {
+      "open_facts_owned": true,
+      "labels_not_decisive": true,
+      "exemptions_by_level": true,
+      "state_worksheet_verified": true,
+      "roles_reassessed": true,
+      "no_universal_rules": false
+    }
+  }
+}

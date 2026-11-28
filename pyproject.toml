@@ -1,11 +1,11 @@
 [build-system]
-requires = ["setuptools>=61"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "us_privacy_law_navigator"
-version = "0.0.1"
-description = "Scaffold: U.S. privacy-law mapping worksheets and CIPP/US study crosswalk (not legal advice)."
+version = "0.1.0"
+description = "U.S. privacy-law issue spotter (18 book-sourced issue cards, worksheet gates) and CIPP/US study navigator (rule cards, blueprint tracker, state worksheet). Educational, not legal advice."
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
@@ -16,13 +16,19 @@ dependencies = []
 [project.optional-dependencies]
 dev = ["pytest>=7"]
 
+[project.scripts]
+privacynav = "us_privacy_law_navigator.cli:main"
+
 [project.urls]
 Homepage = "https://github.com/phnoniusa-sudo/us-privacy-law-navigator"
 
 [tool.setuptools.packages.find]
 where = ["src"]
 
+[tool.setuptools.package-data]
+us_privacy_law_navigator = ["data/*.json", "data/scenarios/*.json"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 addopts = "-q"
-pythonpath = ["src"]
+pythonpath = ["src", "."]

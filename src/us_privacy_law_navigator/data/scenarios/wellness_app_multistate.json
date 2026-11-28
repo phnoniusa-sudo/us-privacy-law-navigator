@@ -1,0 +1,110 @@
+{
+  "id": "wellness_app_multistate",
+  "order": 1,
+  "synthetic": true,
+  "title": "Consumer wellness app with device data, users in three states (14.10, 11.5)",
+  "organization": "Brightpath Wellness (fictional)",
+  "book_refs": [
+    "14.10",
+    "11.5",
+    "8.2",
+    "14.2",
+    "14.3"
+  ],
+  "states": [
+    "State A",
+    "State B",
+    "State C"
+  ],
+  "facts": {
+    "consumer_facing": true,
+    "privacy_or_ai_claims": true,
+    "health_data": true,
+    "personal_health_record_app": true,
+    "hipaa_covered_entity": false,
+    "business_associate": false,
+    "state_consumers": true,
+    "personal_info_of_residents": true,
+    "biometric_identification": "unknown",
+    "vendor_reuses_data": true,
+    "child_directed": false,
+    "mixed_audience": false,
+    "actual_knowledge_under13": false,
+    "commercial_email": true,
+    "illinois_residents": false
+  },
+  "analysis": {
+    "open_questions": {
+      "biometric_identification": "Product counsel (face-unlock feature design review)"
+    },
+    "conclusions": [
+      {
+        "card": "hipaa",
+        "conclusion": "HIPAA not indicated for this product line",
+        "basis": "facts",
+        "detail": "not acting for a covered entity; consumer-direct product"
+      }
+    ],
+    "exemptions": [],
+    "state_worksheet": [
+      {
+        "state": "State A",
+        "last_verified": "2026-11-15",
+        "source": "official statute and regulator page (recorded in the worksheet)"
+      },
+      {
+        "state": "State B",
+        "last_verified": "2026-11-15",
+        "source": "official statute and regulator page (recorded in the worksheet)"
+      },
+      {
+        "state": "State C",
+        "last_verified": "2026-11-15",
+        "source": "official statute and regulator page (recorded in the worksheet)"
+      }
+    ],
+    "roles": [
+      {
+        "activity": "app service",
+        "role": "controller"
+      },
+      {
+        "activity": "analytics vendor model training",
+        "role": "vendor no longer acting only as processor",
+        "reassessed": true
+      }
+    ],
+    "notes": "Each state is analyzed separately; HBNR assessed after HIPAA status; marketing claims compared with actual sharing."
+  },
+  "expect": {
+    "status": "OPEN_QUESTIONS",
+    "issues": {
+      "ftc-act-5": "IMPLICATED",
+      "ftc-hbnr": "IMPLICATED",
+      "can-spam": "IMPLICATED",
+      "state-consumer-privacy": "IMPLICATED",
+      "state-security-breach": "IMPLICATED",
+      "biometric": "NEEDS_FACTS",
+      "coppa": "NOT_INDICATED",
+      "ferpa": "NOT_INDICATED",
+      "glba": "NOT_INDICATED",
+      "fcra": "NOT_INDICATED",
+      "hipaa": "NOT_INDICATED",
+      "gina": "NOT_INDICATED",
+      "ecpa": "NOT_INDICATED",
+      "vppa": "NOT_INDICATED",
+      "tcpa": "NOT_INDICATED",
+      "privacy-act": "NOT_INDICATED",
+      "employment": "NOT_INDICATED",
+      "cross-border-dsp": "NOT_INDICATED"
+    },
+    "gates": {
+      "open_facts_owned": true,
+      "labels_not_decisive": true,
+      "exemptions_by_level": true,
+      "state_worksheet_verified": true,
+      "roles_reassessed": true,
+      "no_universal_rules": true
+    }
+  }
+}

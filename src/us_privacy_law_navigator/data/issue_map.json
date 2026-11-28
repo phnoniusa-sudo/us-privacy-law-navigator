@@ -1,0 +1,525 @@
+{
+  "note": "Issue cards summarize what the book states, with sections. A card marks a question to analyze, never a legal conclusion. Confirm current law in primary sources (App. B).",
+  "cards": [
+    {
+      "id": "ftc-act-5",
+      "name": "FTC Act Section 5 (unfair or deceptive practices)",
+      "book": "8.1-8.3, App. B",
+      "anchor": "FTC Act, Section 5",
+      "question": "Are privacy or security practices unfair or deceptive?",
+      "covers": "Unfair or deceptive acts or practices in or affecting commerce; the FTC also enforces specific statutes and rules. Banks and certain other regulated entities are excluded from some parts of FTC jurisdiction.",
+      "duties": "Deception: a material representation, omission or practice likely to mislead consumers acting reasonably. Unfairness: substantial injury consumers cannot reasonably avoid, not outweighed by countervailing benefits.",
+      "enforcement": "FTC investigation and enforcement; Section 5 generally gives no private right to sue.",
+      "boundary": "Section 5 is broad but is not a general federal privacy code.",
+      "distractor": "Treating Section 5 as one comprehensive rule set for every organization and data type.",
+      "facts_needed": [
+        "what consumers were told",
+        "what the business actually did",
+        "evidence supporting claims",
+        "injury or risk"
+      ],
+      "implicated_if": [
+        [
+          "consumer_facing",
+          "privacy_or_ai_claims"
+        ]
+      ],
+      "consider_if": [
+        [
+          "consumer_facing"
+        ]
+      ]
+    },
+    {
+      "id": "coppa",
+      "name": "COPPA and the FTC COPPA Rule",
+      "book": "9.2-9.4, App. B",
+      "anchor": "COPPA and implementing rule",
+      "question": "Is the service directed to children or knowingly collecting covered data?",
+      "covers": "Operators of websites or online services directed to children, mixed-audience services, and general-audience services with actual knowledge that they collect personal information from a child under 13.",
+      "duties": "COPPA duties in practice (9.4), including parental consent; a child-directed service primarily directed to children generally must treat all users as children.",
+      "enforcement": "FTC (state roles and youth-privacy laws add layers, 9.7).",
+      "boundary": "A general-audience service is not automatically child-directed simply because children sometimes use it.",
+      "distractor": "Relying on a '13+' label or an adults-only statement when product, marketing and actual audience show the service is directed to children.",
+      "facts_needed": [
+        "child-directed factors (subject matter, visuals, characters, audience evidence)",
+        "actual knowledge of users under 13",
+        "age-screen design"
+      ],
+      "implicated_if": [
+        [
+          "child_directed"
+        ],
+        [
+          "mixed_audience"
+        ],
+        [
+          "actual_knowledge_under13"
+        ]
+      ],
+      "consider_if": []
+    },
+    {
+      "id": "ferpa",
+      "name": "FERPA (education records)",
+      "book": "9.6, 16.7",
+      "anchor": null,
+      "question": "Is this personally identifiable information from education records of a covered school, or of a party acting for it?",
+      "covers": "Educational agencies and institutions that receive funds under a program administered by the U.S. Department of Education; education records directly related to a student and maintained by the school or a party acting for it.",
+      "duties": "Parents (or eligible students) can inspect and review records, seek amendment and consent to disclosures except where an exception applies.",
+      "enforcement": "Administered by the U.S. Department of Education.",
+      "boundary": "Not every record held on a campus is an education record; directory information is a limited exception, not a blanket label.",
+      "distractor": "Assuming a record is outside FERPA because a vendor stores it.",
+      "facts_needed": [
+        "school funding status",
+        "whether records are education records",
+        "school-official exception conditions for the vendor"
+      ],
+      "implicated_if": [
+        [
+          "ed_funded_institution",
+          "education_records"
+        ],
+        [
+          "acts_for_school",
+          "education_records"
+        ]
+      ],
+      "consider_if": [
+        [
+          "education_records"
+        ]
+      ]
+    },
+    {
+      "id": "glba",
+      "name": "GLBA, Regulation P and the Safeguards Rule",
+      "book": "10.2-10.4, App. B",
+      "anchor": "GLBA and implementing rules",
+      "question": "Is the entity a covered financial institution and what information is involved?",
+      "covers": "Financial institutions under a functional definition tied to activities that are financial in nature; nonpublic personal information (NPI).",
+      "duties": "Privacy notices and opt-out under Regulation P; information security under the Safeguards Rule or the prudential regulator's standards.",
+      "enforcement": "Depends on the institution: banking agencies, the SEC, state insurance regulators, the FTC and others.",
+      "boundary": "Publicly available information is generally excluded from NPI, but lists derived using NPI can remain protected; coverage is not identical across every GLBA rule.",
+      "distractor": "Assuming a transformed format (features, embeddings, logs) has left GLBA's scope.",
+      "facts_needed": [
+        "financial activities",
+        "consumer vs customer relationship",
+        "regulator",
+        "where NPI and derived copies travel"
+      ],
+      "implicated_if": [
+        [
+          "financial_activities",
+          "nonpublic_personal_info"
+        ]
+      ],
+      "consider_if": [
+        [
+          "financial_activities"
+        ]
+      ]
+    },
+    {
+      "id": "fcra",
+      "name": "Fair Credit Reporting Act",
+      "book": "10.5-10.8, 16.2, App. B",
+      "anchor": "FCRA",
+      "question": "Is information used or furnished for eligibility or another covered purpose?",
+      "covers": "Consumer reporting agencies, users of consumer reports and furnishers.",
+      "duties": "CRAs: accuracy procedures, disclosure, disputes, permissible purpose; users: permissible purpose and adverse-action steps; furnishers: accuracy policies and dispute investigation.",
+      "enforcement": "Not summarized on this card; identify the regulator and any individual rights from 10.5-10.8, 18.2 and primary sources.",
+      "boundary": "Permissible purpose is consumer-specific; a contract with a data broker or an API checkbox does not create one.",
+      "distractor": "Assuming a 'risk signal' or 'trust score' label keeps a product outside the CRA definition.",
+      "facts_needed": [
+        "source of the consumer information",
+        "eligibility purpose",
+        "who assembles or evaluates the data",
+        "furnishing relationships"
+      ],
+      "implicated_if": [
+        [
+          "eligibility_decisions",
+          "third_party_consumer_data"
+        ],
+        [
+          "furnishes_to_cra"
+        ]
+      ],
+      "consider_if": [
+        [
+          "eligibility_decisions"
+        ]
+      ]
+    },
+    {
+      "id": "hipaa",
+      "name": "HIPAA Privacy, Security and Breach Notification Rules",
+      "book": "11.2-11.4, App. B",
+      "anchor": "HIPAA statutes and rules",
+      "question": "Is the actor covered and is the information protected health information?",
+      "covers": "Covered entities (health plans, clearinghouses, providers conducting standard electronic transactions) and, in defined circumstances, business associates.",
+      "duties": "Permitted uses and authorizations, individual rights, security safeguards, breach notification; a business associate agreement is generally required.",
+      "enforcement": "Rules adopted by HHS; confirm the enforcement path in 18.2 and primary sources.",
+      "boundary": "Not a general federal privacy law for every company that possesses medical or wellness data.",
+      "distractor": "Calling a vendor a 'technology provider' or 'AI platform' to avoid business-associate status when the facts meet the definition.",
+      "facts_needed": [
+        "covered-entity status",
+        "business-associate function",
+        "whether the data is PHI"
+      ],
+      "implicated_if": [
+        [
+          "hipaa_covered_entity",
+          "health_data"
+        ],
+        [
+          "business_associate",
+          "health_data"
+        ]
+      ],
+      "consider_if": []
+    },
+    {
+      "id": "ftc-hbnr",
+      "name": "FTC Health Breach Notification Rule",
+      "book": "11.5, 15",
+      "anchor": null,
+      "question": "Is a non-HIPAA product a personal health record or related entity under the rule?",
+      "covers": "Vendors of personal health records, PHR-related entities and their third-party service providers, as defined; many health apps drawing from multiple sources.",
+      "duties": "Breach notification for identifiable health information, including unauthorized disclosures (2024 amendments).",
+      "enforcement": "FTC.",
+      "boundary": "Not a HIPAA substitute; first determine HIPAA status, then assess the HBNR separately.",
+      "distractor": "Assuming a consumer health app is unregulated because it is outside HIPAA.",
+      "facts_needed": [
+        "HIPAA status of each product line",
+        "sources of health information",
+        "who controls the record"
+      ],
+      "implicated_if": [
+        [
+          "personal_health_record_app",
+          "health_data",
+          "!hipaa_covered_entity",
+          "!business_associate"
+        ]
+      ],
+      "consider_if": [
+        [
+          "health_data",
+          "!hipaa_covered_entity",
+          "!business_associate"
+        ]
+      ]
+    },
+    {
+      "id": "gina",
+      "name": "GINA Titles I and II",
+      "book": "11.6",
+      "anchor": null,
+      "question": "Is genetic information (including family medical history) used in health coverage or employment decisions?",
+      "covers": "Title I: health insurers and group health plans. Title II: covered employers, employment agencies, labor organizations and certain training programs.",
+      "duties": "Limits on use of genetic information in eligibility, premiums and employment decisions; limits on requesting or requiring it; confidentiality and separate records.",
+      "enforcement": "Not summarized on this card; confirm per title in primary sources.",
+      "boundary": "GINA does not extend its federal protections to life, disability or long-term-care insurance and is not a general genetic-privacy law.",
+      "distractor": "Thinking GINA only matters for raw DNA sequences.",
+      "facts_needed": [
+        "genetic information categories",
+        "health coverage or employment context"
+      ],
+      "implicated_if": [
+        [
+          "genetic_info",
+          "health_plan_or_insurer"
+        ],
+        [
+          "genetic_info",
+          "employer"
+        ]
+      ],
+      "consider_if": [
+        [
+          "genetic_info"
+        ]
+      ]
+    },
+    {
+      "id": "biometric",
+      "name": "Biometric information laws (e.g., Illinois BIPA)",
+      "book": "11.7, 15",
+      "anchor": null,
+      "question": "Is biological or behavioral data processed to identify a person, and which state definitions apply?",
+      "covers": "Definitions vary by law; Illinois BIPA applies to defined biometric identifiers and biometric information held by private entities.",
+      "duties": "BIPA in broad terms: public retention and destruction policy, notice and written release before collection, limits on sale or profit, disclosure restrictions, reasonable protection.",
+      "enforcement": "BIPA has a private right of action.",
+      "boundary": "A photograph is not necessarily a biometric identifier under every statute; a face template generated from it may be.",
+      "distractor": "Analyzing 'biometric' at the level of the sensor or file type instead of the data and processing.",
+      "facts_needed": [
+        "identification use",
+        "templates generated",
+        "states of the people involved"
+      ],
+      "implicated_if": [
+        [
+          "biometric_identification",
+          "illinois_residents"
+        ]
+      ],
+      "consider_if": [
+        [
+          "biometric_identification"
+        ]
+      ]
+    },
+    {
+      "id": "ecpa",
+      "name": "ECPA: Wiretap Act and Stored Communications Act",
+      "book": "12.1-12.4, App. B",
+      "anchor": "ECPA and related statutes",
+      "question": "Does access, interception, or disclosure implicate protected communications?",
+      "covers": "Interception and disclosure of communication contents; unauthorized access to stored communications; ECS and RCS provider disclosures; pen register and trap-and-trace rules.",
+      "duties": "Avoid covered interception, access or disclosure absent an exception (for example a party's consent, provider ordinary course, specified government authority).",
+      "enforcement": "Federal statutes with state wiretap laws in addition.",
+      "boundary": "These statutes do not create a single federal rule for every web tracking technology.",
+      "distractor": "Letting a label such as 'analytics', 'quality monitoring' or 'AI' decide the legal result.",
+      "facts_needed": [
+        "content vs non-content",
+        "in transit vs stored",
+        "who acquires",
+        "whose consent",
+        "state laws by party and device location"
+      ],
+      "implicated_if": [
+        [
+          "communications_content_capture"
+        ],
+        [
+          "stored_communications_access"
+        ]
+      ],
+      "consider_if": []
+    },
+    {
+      "id": "vppa",
+      "name": "Video Privacy Protection Act",
+      "book": "12.5",
+      "anchor": null,
+      "question": "Does a video provider disclose information identifying a person as having requested or obtained specific video materials?",
+      "covers": "'Video tape service providers', including providers of similar audiovisual materials; courts have considered streaming, publishers, apps and tracking.",
+      "duties": "No knowing disclosure of viewing PII except under exceptions such as informed, distinct, withdrawable written consent.",
+      "enforcement": "Private right of action with statutory remedies.",
+      "boundary": "Courts differ on how the law applies to modern online services.",
+      "distractor": "Assuming a hashed email or device ID makes the disclosure anonymous.",
+      "facts_needed": [
+        "titles or categories sent",
+        "identifiers sent",
+        "whether the third party can link to a person",
+        "consent form"
+      ],
+      "implicated_if": [
+        [
+          "video_content",
+          "viewing_data_to_third_parties"
+        ]
+      ],
+      "consider_if": [
+        [
+          "video_content"
+        ]
+      ]
+    },
+    {
+      "id": "tcpa",
+      "name": "Telephone Consumer Protection Act",
+      "book": "12.6",
+      "anchor": null,
+      "question": "Are calls or texts made with an autodialer or artificial or prerecorded voice, and what consent applies?",
+      "covers": "Certain calls and texts using an automatic telephone dialing system or artificial or prerecorded voice; telephone solicitations; do-not-call; fax ads. FCC rules add detail.",
+      "duties": "Consent or exemption depending on number type, technology, purpose; prior express written consent for covered telemarketing.",
+      "enforcement": "FCC rules; state telemarketing statutes may be stricter.",
+      "boundary": "The FCC has clarified that AI-generated or cloned voices fall within the TCPA's artificial-voice rules.",
+      "distractor": "Assuming a customer relationship or an existing phone number permits every automated call or text.",
+      "facts_needed": [
+        "number type",
+        "technology",
+        "message purpose",
+        "consent records"
+      ],
+      "implicated_if": [
+        [
+          "automated_calls_or_texts"
+        ]
+      ],
+      "consider_if": []
+    },
+    {
+      "id": "can-spam",
+      "name": "CAN-SPAM Act",
+      "book": "12.7",
+      "anchor": null,
+      "question": "Is the email commercial, and are the transmission, opt-out and suppression duties met?",
+      "covers": "Commercial email, including business-to-business messages.",
+      "duties": "Truthful headers, non-deceptive subject lines, identification where required, postal address, functioning opt-out honored within 10 business days, opt-out available at least 30 days.",
+      "enforcement": "Both the promoted company and the sender can have responsibility.",
+      "boundary": "Does not generally require opt-in before sending commercial email.",
+      "distractor": "Treating CAN-SPAM as an opt-in law, or charging or adding steps to opt out.",
+      "facts_needed": [
+        "message purpose",
+        "sender and advertiser",
+        "opt-out process"
+      ],
+      "implicated_if": [
+        [
+          "commercial_email"
+        ]
+      ],
+      "consider_if": []
+    },
+    {
+      "id": "privacy-act",
+      "name": "Privacy Act of 1974",
+      "book": "13.2-13.4, App. B",
+      "anchor": "Privacy Act and agency rules",
+      "question": "Is a federal agency system of records or disclosure rule implicated?",
+      "covers": "Federal agencies; records about U.S. citizens and lawful permanent residents retrieved by name or assigned identifier (system of records); contractors operating a system for an agency under 5 U.S.C. 552a(m).",
+      "duties": "Agency duties (13.3), SORNs and PIAs (13.4).",
+      "enforcement": "Agency accountability; contractor employees may be treated as agency employees for criminal provisions.",
+      "boundary": "A contractor does not automatically become an agency; actual retrieval practices matter.",
+      "distractor": "Assuming every agency document naming someone is governed by every Privacy Act provision.",
+      "facts_needed": [
+        "agency status",
+        "retrieval by identifier",
+        "contract structure",
+        "vendor reuse of data"
+      ],
+      "implicated_if": [
+        [
+          "federal_agency",
+          "retrieved_by_identifier"
+        ],
+        [
+          "operates_system_for_agency",
+          "retrieved_by_identifier"
+        ]
+      ],
+      "consider_if": [
+        [
+          "federal_agency"
+        ],
+        [
+          "operates_system_for_agency"
+        ]
+      ]
+    },
+    {
+      "id": "state-consumer-privacy",
+      "name": "State comprehensive consumer privacy laws",
+      "book": "14.1-14.9, App. C",
+      "anchor": null,
+      "question": "Which consumers count, which thresholds are met, what roles apply, and which exemptions apply by entity, data and purpose?",
+      "covers": "Varies by state: consumers acting in an individual or household context; annual thresholds by number of residents and sometimes revenue from selling data; controller and processor roles.",
+      "duties": "Rights by function, sensitive data and minimization, assessments and profiling, notices, contracts and security (14.4-14.7).",
+      "enforcement": "Commonly the attorney general or another designated state regulator; many laws create no general private right of action under the comprehensive statute (14.7).",
+      "boundary": "Exemptions may apply to an entity, a data type or a processing activity; they are not interchangeable.",
+      "distractor": "Starting from a law's name and assuming coverage, or using a raw record count as a substitute for statutory analysis.",
+      "facts_needed": [
+        "residents by state and signal used",
+        "threshold counting assumptions",
+        "controller/processor roles per activity",
+        "exemption matrix"
+      ],
+      "implicated_if": [
+        [
+          "state_consumers"
+        ]
+      ],
+      "consider_if": []
+    },
+    {
+      "id": "state-security-breach",
+      "name": "State security, disposal and breach-notification laws",
+      "book": "15.1-15.15",
+      "anchor": null,
+      "question": "Which reasonable-security, disposal and breach-notification duties apply to residents' personal information?",
+      "covers": "All fifty states, D.C. and U.S. territories have breach-notification laws; states also impose reasonable-security and secure-disposal duties.",
+      "duties": "Breach triage and notice by residents, data types, time limits, recipients and exceptions; security and disposal controls with evidence.",
+      "enforcement": "Varies by state; confirm in current statutes (15).",
+      "boundary": "States do not use one common definition of a breach or one common deadline.",
+      "distractor": "Assuming a single notification rule applies everywhere.",
+      "facts_needed": [
+        "residents' states",
+        "data elements held",
+        "security and disposal controls"
+      ],
+      "implicated_if": [
+        [
+          "personal_info_of_residents"
+        ]
+      ],
+      "consider_if": []
+    },
+    {
+      "id": "employment",
+      "name": "Employment privacy layers",
+      "book": "16.1-16.6",
+      "anchor": null,
+      "question": "What relationship and decision are involved, and which anti-discrimination, consumer-reporting, monitoring and state layers apply?",
+      "covers": "No single federal employee privacy law; overlapping anti-discrimination (Title VII, ADA, ADEA, GINA), FCRA, monitoring, labor, biometric, health and state rules.",
+      "duties": "Match monitoring to purpose; for AI in hiring, job relevance, validation evidence and adverse-impact review; accommodation duties.",
+      "enforcement": "EEOC materials address AI selection tools under Title VII, the ADA and the ADEA; other federal and state authorities vary.",
+      "boundary": "An employee notice may satisfy a notice duty but does not authorize discrimination.",
+      "distractor": "Treating a vendor's 'AI' label as a legal category.",
+      "facts_needed": [
+        "relationship (applicant, employee, contractor)",
+        "decision influenced",
+        "monitoring method and purpose",
+        "jurisdictions"
+      ],
+      "implicated_if": [
+        [
+          "employees_or_applicants",
+          "ai_in_employment_decisions"
+        ],
+        [
+          "employees_or_applicants",
+          "workplace_monitoring"
+        ]
+      ],
+      "consider_if": [
+        [
+          "employees_or_applicants"
+        ]
+      ]
+    },
+    {
+      "id": "cross-border-dsp",
+      "name": "Cross-border data and the DOJ Data Security Program",
+      "book": "17.1-17.8",
+      "anchor": null,
+      "question": "Does a transaction give a country of concern or covered person access to U.S. government-related or bulk sensitive personal data?",
+      "covers": "Data brokerage, vendor, employment and investment agreements meeting the access and data conditions (28 C.F.R. Part 202, effective April 8, 2025).",
+      "duties": "Prohibited vs restricted transactions; restricted ones need security requirements, due diligence, audits and reporting.",
+      "enforcement": "DOJ.",
+      "boundary": "A targeted national-security regime, not a general international privacy-transfer code; there are exclusions and exemptions.",
+      "distractor": "Using 'bulk' colloquially or assuming encryption or pseudonymization removes data from scope.",
+      "facts_needed": [
+        "counterparty and ownership",
+        "country of concern or covered person status",
+        "data categories and volumes",
+        "transaction category"
+      ],
+      "implicated_if": [
+        [
+          "foreign_counterparty_access",
+          "country_of_concern_or_covered_person",
+          "sensitive_or_gov_data"
+        ]
+      ],
+      "consider_if": [
+        [
+          "foreign_counterparty_access"
+        ]
+      ]
+    }
+  ]
+}

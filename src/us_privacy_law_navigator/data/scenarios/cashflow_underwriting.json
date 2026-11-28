@@ -1,0 +1,86 @@
+{
+  "id": "cashflow_underwriting",
+  "order": 3,
+  "synthetic": true,
+  "title": "Lender's cash-flow underwriting model with automated payment-reminder texts (10.12, 12.6)",
+  "organization": "Northgate Lending (fictional)",
+  "book_refs": [
+    "10.2",
+    "10.5",
+    "10.12",
+    "12.6",
+    "14.3"
+  ],
+  "states": [
+    "State A",
+    "State B"
+  ],
+  "facts": {
+    "consumer_facing": true,
+    "privacy_or_ai_claims": false,
+    "financial_activities": true,
+    "nonpublic_personal_info": true,
+    "eligibility_decisions": true,
+    "third_party_consumer_data": true,
+    "furnishes_to_cra": "unknown",
+    "automated_calls_or_texts": true,
+    "state_consumers": true,
+    "personal_info_of_residents": true,
+    "vendor_reuses_data": false
+  },
+  "analysis": {
+    "open_questions": {
+      "furnishes_to_cra": "Credit operations lead"
+    },
+    "exemptions": [
+      {
+        "law": "state consumer privacy",
+        "level": "entity",
+        "basis": "industry",
+        "rationale": ""
+      }
+    ],
+    "state_worksheet": [
+      {
+        "state": "State A",
+        "last_verified": "2026-11-15",
+        "source": "official statute"
+      },
+      {
+        "state": "State B"
+      }
+    ],
+    "notes": "Bank-account data and derived features are mapped as NPI."
+  },
+  "expect": {
+    "status": "GAPS",
+    "issues": {
+      "glba": "IMPLICATED",
+      "fcra": "IMPLICATED",
+      "tcpa": "IMPLICATED",
+      "state-consumer-privacy": "IMPLICATED",
+      "state-security-breach": "IMPLICATED",
+      "ftc-act-5": "CONSIDER",
+      "coppa": "NOT_INDICATED",
+      "ferpa": "NOT_INDICATED",
+      "hipaa": "NOT_INDICATED",
+      "ftc-hbnr": "NOT_INDICATED",
+      "gina": "NOT_INDICATED",
+      "biometric": "NOT_INDICATED",
+      "ecpa": "NOT_INDICATED",
+      "vppa": "NOT_INDICATED",
+      "can-spam": "NOT_INDICATED",
+      "privacy-act": "NOT_INDICATED",
+      "employment": "NOT_INDICATED",
+      "cross-border-dsp": "NOT_INDICATED"
+    },
+    "gates": {
+      "open_facts_owned": true,
+      "labels_not_decisive": true,
+      "exemptions_by_level": false,
+      "state_worksheet_verified": false,
+      "roles_reassessed": true,
+      "no_universal_rules": true
+    }
+  }
+}

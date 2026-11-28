@@ -1,0 +1,104 @@
+{
+  "crosswalk_note": "Study organizer alongside the current official IAPP body of knowledge; not an official blueprint and does not reproduce exam questions (App. A).",
+  "crosswalk": [
+    [
+      "Privacy foundations and terminology",
+      "1-5",
+      "Data lifecycle, principles, roles, risk"
+    ],
+    [
+      "U.S. legal framework",
+      "2, 6-18",
+      "Federal/state sources, sector laws, remedies"
+    ],
+    [
+      "Privacy program operations",
+      "27, 32-40",
+      "Governance, notices, rights, vendors, security"
+    ],
+    [
+      "AI and emerging technology",
+      "4, 19-31",
+      "Lifecycle, impact, procurement, assurance"
+    ],
+    [
+      "Applied judgment",
+      "41-47",
+      "Scenario analysis, escalation, integrated controls"
+    ]
+  ],
+  "blueprint_note": "Domain ranges from the BoK and Exam Blueprint version 2.6.1 as reported in the book (46 §2). Ranges signal relative emphasis, not the exact mix on a form. Verify the current official blueprint before studying.",
+  "blueprint": [
+    [
+      "I",
+      "The U.S. Privacy Environment",
+      27,
+      33
+    ],
+    [
+      "II",
+      "Federal Privacy Laws",
+      15,
+      19
+    ],
+    [
+      "III",
+      "Government and Court Access to Private-Sector Information",
+      3,
+      5
+    ],
+    [
+      "IV",
+      "Workplace Privacy",
+      4,
+      6
+    ],
+    [
+      "V",
+      "State Privacy Laws",
+      17,
+      21
+    ]
+  ],
+  "tracker_fields": [
+    "Official indicator",
+    "Legal sources",
+    "Core distinction",
+    "Application scenario",
+    "Confidence (1-5)",
+    "Evidence",
+    "Next review"
+  ],
+  "indicator_questions": [
+    "Which branch or agency performs this function?",
+    "What facts establish statutory scope?",
+    "Who is regulated: the organization, a service provider, a data broker, or another actor?",
+    "What information and activity trigger the rule?",
+    "What exception, limitation, or defense may apply?",
+    "Who enforces the requirement, and is there a private right of action?",
+    "What facts distinguish a state-law obligation from a federal sectoral rule?",
+    "What is the next step for a privacy professional who lacks a critical fact?"
+  ],
+  "review_questions": [
+    "Why is security necessary but insufficient for privacy?",
+    "What facts determine whether a sector statute applies?",
+    "Why should an AI inventory track use cases as well as models?",
+    "Name three controls for limiting generative AI input exposure.",
+    "What makes human oversight meaningful?",
+    "Why can an average accuracy score conceal unacceptable harm?",
+    "What events should trigger a renewed risk assessment?",
+    "What should an organization verify before relying on a vendor's deletion claim?"
+  ],
+  "state_worksheet_columns": [
+    "Jurisdiction",
+    "Effective/version date",
+    "Covered entities and thresholds",
+    "Sensitive data",
+    "Rights and deadlines",
+    "Opt-outs/consent",
+    "Assessments",
+    "Exemptions",
+    "Regulator/remedies",
+    "Last verified/source"
+  ]
+}

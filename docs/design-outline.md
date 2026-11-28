@@ -1,24 +1,20 @@
 # Design outline
 
-**Status: scaffold only.** This note records intended shape. Nothing described here is implemented yet.
-
 ## Purpose
 
-A study and practitioner worksheet project for mapping facts (data types, roles, jurisdictions, sector, transfers) to U.S. federal, state, and sectoral privacy questions, plus a CIPP/US topic crosswalk.
+Map synthetic facts (data types, roles, jurisdictions, sector, transfers) to U.S. federal, state and sectoral privacy questions, and support CIPP/US study (book Ch. 1-18, 46; App. A, B, C, L).
 
-## Source
+## Pipeline
 
-*AI Governance, Privacy, and U.S. Data Protection (G. Phnoni)* — Chapters 1–18 and 46; Appendices A, B, C, and L.
+1. `issues.py` loads `data/issue_map.json` (18 book-sourced cards) and evaluates each card's `implicated_if` and `consider_if` groups against facts that are `true`, `false` or `"unknown"`.
+2. `gates.py` checks the worksheet: open facts owned, labels not decisive, exemptions by level, state rows verified, roles reassessed, no universal-rule claims.
+3. `scenario.py` sets status (GAPS, OPEN_QUESTIONS, READY_FOR_COUNSEL_REVIEW) and compares with `expect`.
+4. `study.py` builds 46 §5.3 rule cards, the App. C worksheet and an illustrative study-hour split.
+5. `plugins.py` loads the private core when installed (`PRIVACYNAV_NO_CORE=1` disables it).
 
-## Intended shape
+## Public / private split
 
-- Keep all examples synthetic or explicitly labeled as fictional.
-- Produce worksheets, schemas, checklists, or tests that support privacy operations and AI governance.
-- Stay design-only: no exploit code, no live-system attacks, and no legal opinions.
-
-## Next (not in this commit)
-
-Implement the planned scope in later, reviewed increments.
+Public: engine, cards, five scenarios, study tools, tests. Private core: answer-keyed fact-pattern pack, issue-spotting scorer, App. L suggested answers and capstone rubric scorer, original practice question bank.
 
 ## Disclaimer
 

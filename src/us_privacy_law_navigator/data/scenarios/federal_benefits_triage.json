@@ -1,0 +1,62 @@
+{
+  "id": "federal_benefits_triage",
+  "order": 5,
+  "synthetic": true,
+  "title": "Contractor operates a benefits triage assistant for a federal agency (13.9)",
+  "organization": "Civic Systems Inc. for a fictional agency",
+  "book_refs": [
+    "13.2",
+    "13.7",
+    "13.9"
+  ],
+  "states": [],
+  "facts": {
+    "operates_system_for_agency": true,
+    "retrieved_by_identifier": true,
+    "federal_agency": false,
+    "personal_info_of_residents": true,
+    "vendor_reuses_data": false
+  },
+  "analysis": {
+    "open_questions": {},
+    "conclusions": [
+      {
+        "card": "privacy-act",
+        "conclusion": "Privacy Act requirements flow into the contract under 552a(m)",
+        "basis": "facts"
+      }
+    ],
+    "notes": "Retrieval by case number is documented; vendor may not retain prompts for product improvement."
+  },
+  "expect": {
+    "status": "READY_FOR_COUNSEL_REVIEW",
+    "issues": {
+      "privacy-act": "IMPLICATED",
+      "state-security-breach": "IMPLICATED",
+      "ftc-act-5": "NOT_INDICATED",
+      "coppa": "NOT_INDICATED",
+      "ferpa": "NOT_INDICATED",
+      "glba": "NOT_INDICATED",
+      "fcra": "NOT_INDICATED",
+      "hipaa": "NOT_INDICATED",
+      "ftc-hbnr": "NOT_INDICATED",
+      "gina": "NOT_INDICATED",
+      "biometric": "NOT_INDICATED",
+      "ecpa": "NOT_INDICATED",
+      "vppa": "NOT_INDICATED",
+      "tcpa": "NOT_INDICATED",
+      "can-spam": "NOT_INDICATED",
+      "state-consumer-privacy": "NOT_INDICATED",
+      "employment": "NOT_INDICATED",
+      "cross-border-dsp": "NOT_INDICATED"
+    },
+    "gates": {
+      "open_facts_owned": true,
+      "labels_not_decisive": true,
+      "exemptions_by_level": true,
+      "state_worksheet_verified": true,
+      "roles_reassessed": true,
+      "no_universal_rules": true
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "school_ai_tutor",
+  "order": 2,
+  "synthetic": true,
+  "title": "AI tutor sold to elementary schools (9.10, 16.7)",
+  "organization": "Lumen Learning Tools (fictional)",
+  "book_refs": [
+    "9.3",
+    "9.6",
+    "9.10",
+    "16.7"
+  ],
+  "states": [
+    "State A"
+  ],
+  "facts": {
+    "consumer_facing": true,
+    "privacy_or_ai_claims": true,
+    "child_directed": true,
+    "acts_for_school": true,
+    "education_records": true,
+    "ed_funded_institution": false,
+    "state_consumers": false,
+    "personal_info_of_residents": true,
+    "vendor_reuses_data": false
+  },
+  "analysis": {
+    "open_questions": {},
+    "conclusions": [
+      {
+        "card": "coppa",
+        "conclusion": "COPPA does not apply",
+        "basis": "label",
+        "label": "terms of service say users must be 13+"
+      },
+      {
+        "card": "ferpa",
+        "conclusion": "FERPA questions handled via school contract",
+        "basis": "facts"
+      }
+    ],
+    "notes": "Product, characters and marketing target young students."
+  },
+  "expect": {
+    "status": "GAPS",
+    "issues": {
+      "ftc-act-5": "IMPLICATED",
+      "coppa": "IMPLICATED",
+      "ferpa": "IMPLICATED",
+      "state-security-breach": "IMPLICATED",
+      "glba": "NOT_INDICATED",
+      "fcra": "NOT_INDICATED",
+      "hipaa": "NOT_INDICATED",
+      "ftc-hbnr": "NOT_INDICATED",
+      "gina": "NOT_INDICATED",
+      "biometric": "NOT_INDICATED",
+      "ecpa": "NOT_INDICATED",
+      "vppa": "NOT_INDICATED",
+      "tcpa": "NOT_INDICATED",
+      "can-spam": "NOT_INDICATED",
+      "privacy-act": "NOT_INDICATED",
+      "state-consumer-privacy": "NOT_INDICATED",
+      "employment": "NOT_INDICATED",
+      "cross-border-dsp": "NOT_INDICATED"
+    },
+    "gates": {
+      "open_facts_owned": true,
+      "labels_not_decisive": false,
+      "exemptions_by_level": true,
+      "state_worksheet_verified": true,
+      "roles_reassessed": true,
+      "no_universal_rules": true
+    }
+  }
+}
